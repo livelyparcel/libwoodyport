@@ -20,18 +20,35 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void vector_reverse() {
+    std::vector<int> values;
+    values.push_back(1);
+    values.push_back(2);
+    values.push_back(3);
+    std::vector<int> rev;
+    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
+    (void)rev;
+}
+
+void gcd_triple() {
+    int a = 24, b = 36, c = 60;
+    int g = a;
+    for (int d = g; d >= 1; --d) {
+        if (a % d == 0 && b % d == 0 && c % d == 0) { g = d; break; }
+    }
+    (void)g;
+}
+
 extern "C" int cobalt_canyon();
-extern "C" void vivid_marble();
-extern "C" void misty_grove();
-extern "C" void ivory_vale();
-extern "C" void eager_meadow();
+extern "C" void lucid_harbor();
+extern "C" void still_haven();
 
 int main() {
     fibonacci_sum();
     balanced_sum();
-    vivid_marble();
-    misty_grove();
-    ivory_vale();
-    eager_meadow();
+    vector_reverse();
+    gcd_triple();
+    lucid_harbor();
+    still_haven();
     return cobalt_canyon();
 }
